@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="./docs/images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Linear SaaS Control Plane and Phone App for Antigravity" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Linear SaaS Control Plane and Phone App for Antigravity" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@ Use /ade-phone-boss to turn my voice note into a Main Goal and Little Jobs check
 Exception-first inbox: slim 1-line **Focus Lock** at the top, single-line **Voice-First** command bar, **Needs You** pinned with inline **Anti-Spin** unblock + opt-in rule memory, and full dark/light token parity.
 
 <p align="center">
-  <img src="./docs/images/mission-control.jpg" alt="ADE Mission Control Dark Theme Full Width" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control Dark Theme Full Width" width="100%" />
 </p>
 
 <details>
 <summary><strong>Preview Light Theme</strong></summary>
 <p align="center">
-  <img src="./docs/images/mission-light.jpg" alt="ADE Mission Control Light Theme Full Width" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control Light Theme Full Width" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@ Exception-first inbox: slim 1-line **Focus Lock** at the top, single-line **Voic
 Toggle which built-in or custom bots join the active repo Mission (`12` balanced bots: `9` built-in + `3` custom). Create custom specialists on **Neon / Helium / Carbon / Hydrogen** routes with live **6-state SVG previews** (`idle`, `thinking`, `working`, `spin`, `paused`, `done`) and inspectable **`Memory (N)`** drawers.
 
 <p align="center">
-  <img src="./docs/images/bot-squad.jpg" alt="Bot Squad 12-Card Grid Full Width" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="Bot Squad 12-Card Grid Full Width" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./docs/images/custom-bot-modal.jpg" alt="Create Custom Bot Modal Full Width" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="Create Custom Bot Modal Full Width" width="100%" />
 </p>
 
 ### 3-Second 5-Gate Draft PR (Visual Proof + Expanded Diff)
 **Ship Queue** collapses green gates into a slim status strip, attaches sandboxed **Visual Proof** screenshots, shows an expandable **Unified Diff**, and pins a sticky **Send Back / Draft PR** action bar.
 
 <p align="center">
-  <img src="./docs/images/ship-gates.jpg" alt="5-Gate Ship Queue with Visual Proof and Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="5-Gate Ship Queue with Visual Proof and Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
@@ -157,7 +157,7 @@ Toggle which built-in or custom bots join the active repo Mission (`12` balanced
 ## Architecture & Cache-First Memory
 
 <p align="center">
-  <img src="./docs/images/architecture-flow.jpg" alt="End-to-End ADE Architecture and Cache-First Memory Stack" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="End-to-End ADE Architecture and Cache-First Memory Stack" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ Keeping dynamic data at the tail preserves Implicit Prompt Cache hit rates acros
 ## Antigravity Phone App & Multilingual Voice
 
 <p align="center">
-  <img src="./docs/images/mobile-voice.jpg" alt="Antigravity Phone App Views, 3 Companion Modes, and 9-Locale Voice" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Antigravity Phone App Views, 3 Companion Modes, and 9-Locale Voice" width="100%" />
 </p>
 
 - **Mobile-First `≤780px` Shell**: Collapses the left sidebar into a 4-tab bottom bar (**Command** / **Ship** / **Ops** / **Crew**) with `16px` anti-zoom inputs, `≥44px` touch targets, `env(safe-area-inset-*)` clearance, and automatic polling pause when `document.hidden` is true.
