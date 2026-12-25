@@ -623,6 +623,19 @@ async function copyText(text, label = tr('toastCopiedDefault')) {
   }
 }
 
+function hasConnectedRepo(d = state.data) {
+  return Boolean(d?.workspace) && ((d?.workspaces || []).length > 0 || Boolean(d?.git?.isRepo));
+}
+
+function requireWorkspaceOrPrompt() {
+  if (hasConnectedRepo()) return true;
+  state.showAddRepo = true;
+  render();
+  showToast(tr('toastNeedRepo'), 3200);
+  setTimeout(() => document.getElementById('repo-path-input')?.focus(), 40);
+  return false;
+}
+
 async function refreshWorkspace(wsPath, { silent = false } = {}) {
   const mySeq = ++refreshSeq;
   lastRefreshAt = Date.now();
@@ -634,7 +647,9 @@ async function refreshWorkspace(wsPath, { silent = false } = {}) {
     if (mySeq !== refreshSeq) return;
     if (updated) {
       applyData(updated);
-      if (!silent) showToast(tr('toastSynced', { name: updated.workspaceName }));
+      if (!silent) {
+        showToast(hasConnectedRepo(updated) && updated.workspaceName ? tr('toastSynced', { name: updated.workspaceName }) : tr('toastSyncedNoRepo'));
+      }
     }
   } catch (err) {
     if (mySeq !== refreshSeq) return;
@@ -738,7 +753,7 @@ function resolveRequestedRole(cleanMission) {
 
 async function dispatchFromBoss(overrideRole = '') {
   const d = state.data;
-  if (!d?.workspace) return;
+  if (!requireWorkspaceOrPrompt()) return;
   if (d.contextBus?.mainGoal?.bossPaused) {
     showToast(tr('toastGlobalStopOn'));
     return;
@@ -1074,9 +1089,13 @@ function renderSidebar(d) {
 
       <div class="ws-picker">
         <select class="ws-select" id="ws-select" aria-label="${esc(tr('switchRepo'))}">
-          ${(d.workspaces || [])
-            .map((w) => `<option value="${esc(w.path)}" ${w.active ? 'selected' : ''}>${esc(w.name)}${w.branch ? ` (${esc(w.branch)})` : ''}</option>`)
-            .join('')}
+          ${
+            (d.workspaces || []).length === 0
+              ? `<option value="" selected disabled>${esc(tr('noRepoOption'))}</option>`
+              : (d.workspaces || [])
+                  .map((w) => `<option value="${esc(w.path)}" ${w.active ? 'selected' : ''}>${esc(w.name)}${w.branch ? ` (${esc(w.branch)})` : ''}</option>`)
+                  .join('')
+          }
         </select>
       </div>
 
@@ -1184,14 +1203,24 @@ function renderSlimFocusTopbar(d) {
   return `
     <header class="focus-topbar ${isPausedAll ? 'paused' : ''}" aria-label="${esc(tr('topbarAria'))}">
       <select class="ws-select-mobile" id="ws-select-mobile" aria-label="${esc(tr('switchRepo'))}">
-        ${(d.workspaces || [])
-          .map((w) => `<option value="${esc(w.path)}" ${w.active ? 'selected' : ''}>${esc(w.name)}</option>`)
-          .join('')}
+        ${
+          (d.workspaces || []).length === 0
+            ? `<option value="" selected disabled>${esc(tr('noRepoOption'))}</option>`
+            : (d.workspaces || [])
+                .map((w) => `<option value="${esc(w.path)}" ${w.active ? 'selected' : ''}>${esc(w.name)}</option>`)
+                .join('')
+        }
       </select>
 
-      <span class="pill mono repo-chip" title="${esc(d.workspace || '')}">
-        ${icon('git-branch', 12)} ${esc(d.workspaceName || '')}
-      </span>
+      ${
+        hasConnectedRepo(d)
+          ? `<span class="pill mono repo-chip" title="${esc(d.workspace)}">
+              ${icon('git-branch', 12)} ${esc(d.workspaceName || d.workspace)}
+            </span>`
+          : `<button type="button" class="pill repo-chip repo-chip-empty" data-action="toggle-add-repo" title="${esc(tr('addRepoTitle'))}">
+              ${icon('plus', 12)} ${esc(tr('noRepoChip'))}
+            </button>`
+      }
 
       <button
         type="button"
@@ -1443,10 +1472,46 @@ function renderHealthyLiveRow(t) {
   `;
 }
 
-function renderFocusInboxSections(activeBots, { showPollToggle = true } = {}) {
+function renderFocusInboxSections(activeBots, { showPollToggle = true, onboarding = false } = {}) {
   const { needsYou, runningHealthy } = splitInboxTasks(activeBots);
 
   if (activeBots.length === 0) {
+    if (onboarding && !hasConnectedRepo()) {
+      return `
+        <section class="onboarding-empty-card" aria-label="${esc(tr('emptyRepoTitle'))}">
+          <div class="onboarding-bots-row" aria-hidden="true">
+            ${botAvatar({ avatarStyle: 'crown', accentColor: '#5e6ad2' }, 'thinking', 40)}
+            ${botAvatar({ avatarStyle: 'visor', accentColor: '#22c55e' }, 'working', 46)}
+            ${botAvatar({ avatarStyle: 'shield', accentColor: '#38bdf8' }, 'idle', 40)}
+          </div>
+          <h2 class="onboarding-empty-title">${esc(tr('emptyRepoTitle'))}</h2>
+          <p class="onboarding-empty-desc">${esc(tr('emptyRepoDesc'))}</p>
+          <div class="onboarding-actions">
+            <button type="button" class="btn btn-primary" data-action="toggle-add-repo">
+              ${icon('plus', 14)} ${esc(tr('emptyRepoCta'))}
+            </button>
+            <button type="button" class="btn" data-nav="crew">
+              ${icon('users', 14)} ${esc(tr('emptyRepoSquadCta'))}
+            </button>
+          </div>
+        </section>
+      `;
+    }
+    if (onboarding && hasConnectedRepo()) {
+      return `
+        <section class="ready-bots-strip" aria-label="${esc(tr('emptyInbox'))}">
+          <div class="ready-bots-avatars" aria-hidden="true">
+            ${botAvatar({ avatarStyle: 'crown', accentColor: '#5e6ad2' }, 'idle', 30)}
+            ${botAvatar({ avatarStyle: 'visor', accentColor: '#22c55e' }, 'working', 30)}
+            ${botAvatar({ avatarStyle: 'shield', accentColor: '#38bdf8' }, 'idle', 30)}
+          </div>
+          <div class="ready-bots-text">
+            <div class="ready-bots-title">${esc(tr('emptyInbox'))}</div>
+            <div class="ready-bots-sub">${esc(tr('emptyReadyHint'))}</div>
+          </div>
+        </section>
+      `;
+    }
     return `
       <div class="live-list">
         <div class="empty">${esc(tr('emptyInbox'))}</div>
@@ -1757,7 +1822,7 @@ function renderBossView(d) {
       </div>
     </section>
 
-    ${renderFocusInboxSections(activeBots, { showPollToggle: true })}
+    ${renderFocusInboxSections(activeBots, { showPollToggle: true, onboarding: true })}
 
     ${
       state.proMode && handoffs.length > 0
@@ -3178,6 +3243,7 @@ function bindEvents() {
         state.composerOwned = '';
         state.composerChecklistText = '';
         const nextWs = e.target.value;
+        if (!nextWs) return;
         const existingLabel = (state.data?.workspaces || []).find((w) => w.path === nextWs)?.name || '';
         runExclusive(async () => {
           try {
@@ -3541,7 +3607,7 @@ function bindEvents() {
 
   document.getElementById('emergency-stop-btn')?.addEventListener('click', () => {
     const d = state.data;
-    if (!d?.workspace) return;
+    if (!requireWorkspaceOrPrompt()) return;
     const nextPaused = !Boolean(d.contextBus?.mainGoal?.bossPaused);
     runExclusive(async () => {
       const res = await callTool('boss_emergency_stop', {
@@ -3561,6 +3627,7 @@ function bindEvents() {
       if (act === 'toggle-add-repo') {
         state.showAddRepo = !state.showAddRepo;
         render();
+        if (state.showAddRepo) setTimeout(() => document.getElementById('repo-path-input')?.focus(), 40);
       } else if (act === 'dismiss-error') {
         state.errorBanner = '';
         render();
@@ -3662,7 +3729,7 @@ function bindEvents() {
   document.getElementById('goal-form')?.addEventListener('submit', (e) => {
     e.preventDefault();
     const ws = state.data?.workspace;
-    if (!ws) return;
+    if (!requireWorkspaceOrPrompt()) return;
     const title = (document.getElementById('goal-title-input')?.value || '').trim();
     const scopeRaw = (document.getElementById('goal-scope-input')?.value || '').trim();
     const focusLock = document.getElementById('goal-lock-select')?.value !== 'false';
@@ -4180,7 +4247,7 @@ function bindEvents() {
 
   document.getElementById('prune-orphans-btn')?.addEventListener('click', () => {
     const ws = state.data?.workspace;
-    if (!ws) return;
+    if (!requireWorkspaceOrPrompt()) return;
     runExclusive(async () => {
       const res = await callTool('prune_orphan_lanes', { workspace: ws });
       await refreshWorkspace(ws, { silent: true });
@@ -4245,7 +4312,7 @@ function bindEvents() {
       const num = Number(btn.getAttribute('data-import-issue'));
       const title = btn.getAttribute('data-issue-title') || `Issue #${num}`;
       const ws = state.data?.workspace;
-      if (!ws) return;
+      if (!requireWorkspaceOrPrompt()) return;
       runExclusive(async () => {
         const res = await callTool('create_worktree_lane', {
           workspace: ws,

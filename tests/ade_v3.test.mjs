@@ -1928,6 +1928,13 @@ test('v3.2.0 global UX: 9-locale i18n parity, browser detection, iframe-safe sto
   assert.ok(appSrc.includes('data-action="toggle-pro-mode"'));
   assert.ok(appSrc.includes('id="lang-select"'));
 
+  // Empty-workspace onboarding guards (prevents blank dropdown, "Synced: ", and silent no-ops)
+  assert.ok(appSrc.includes('toastSyncedNoRepo'));
+  assert.ok(appSrc.includes('noRepoOption'));
+  assert.ok(appSrc.includes('requireWorkspaceOrPrompt'));
+  assert.ok(appSrc.includes('onboarding-empty-card'));
+  assert.ok(appSrc.includes('ready-bots-strip'));
+
   // Multilingual + Cantonese voice section in canonical SKILL.md
   const skillText = fs.readFileSync(path.join(PLUGIN_ROOT, 'skills', 'ade-phone-boss', 'SKILL.md'), 'utf8');
   for (const code of ['zh-HK', 'zh-TW', 'zh-CN', 'ja', 'ko', 'es', 'de', 'fr']) {
