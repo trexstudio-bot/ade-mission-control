@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="../images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Antigravity 专用 Linear 风格控制台与手机 App" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Antigravity 专用 Linear 风格控制台与手机 App" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@
 异常优先收件箱：顶部精简单行 **Focus Lock**、单行 **语音优先** 指令栏、置顶 **Needs You**（内置 **防空转** 解锁与可选规则记忆），完整深色／浅色配色一致。
 
 <p align="center">
-  <img src="../images/mission-control.jpg" alt="ADE Mission Control 深色主题全宽界面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control 深色主题全宽界面" width="100%" />
 </p>
 
 <details>
 <summary><strong>预览浅色主题</strong></summary>
 <p align="center">
-  <img src="../images/mission-light.jpg" alt="ADE Mission Control 浅色主题全宽界面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control 浅色主题全宽界面" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@
 按仓库独立开关参与任务的内置或自定义 Bot（共 `12` 位：`9` 内置 + `3` 自定义）。创建专属 **Neon / Helium / Carbon / Hydrogen** 专家，附实时 **6 态 SVG 动画预览**（`idle`、`thinking`、`working`、`spin`、`paused`、`done`）与可编辑 **`Memory (N)`** 抽屉。
 
 <p align="center">
-  <img src="../images/bot-squad.jpg" alt="Bot 团队 12 格全宽界面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="Bot 团队 12 格全宽界面" width="100%" />
 </p>
 
 <p align="center">
-  <img src="../images/custom-bot-modal.jpg" alt="创建自定义 Bot 弹窗全宽界面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="创建自定义 Bot 弹窗全宽界面" width="100%" />
 </p>
 
 ### 3 秒完成 5 关 Draft PR（Visual Proof + 展开 Diff）
 **发布队列** 会将全部绿灯的关卡折叠为精简状态栏，附上沙盒隔离的 **Visual Proof** 截图、可展开 **Unified Diff**，以及底部固定的 **退回重做 / 创建 Draft PR** 操作栏。
 
 <p align="center">
-  <img src="../images/ship-gates.jpg" alt="5 关发布队列与 Visual Proof 及 Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="5 关发布队列与 Visual Proof 及 Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ 返回顶部</a></p>
@@ -157,7 +157,7 @@
 ## 架构与 Cache-First 记忆
 
 <p align="center">
-  <img src="../images/architecture-flow.jpg" alt="ADE 端到端架构与 Cache-First 记忆栈" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="ADE 端到端架构与 Cache-First 记忆栈" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ flowchart LR
 ## Antigravity 手机 App 与多语言语音
 
 <p align="center">
-  <img src="../images/mobile-voice.jpg" alt="Antigravity 手机 App 界面、3 种连接模式与 9 语言支持" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Antigravity 手机 App 界面、3 种连接模式与 9 语言支持" width="100%" />
 </p>
 
 - **移动优先 `≤780px` 布局**：左侧栏收起为底部 4 格导航（**指挥室** / **审核** / **运维** / **Bot 队**），配 `16px` 防缩放输入框、`≥44px` 触控区、`env(safe-area-inset-*)` 安全间距，切至后台（`document.hidden`）自动暂停轮询。

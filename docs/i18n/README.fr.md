@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="../images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Interface SaaS façon Linear et app mobile pour Antigravity" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Interface SaaS façon Linear et app mobile pour Antigravity" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@ Utilise /ade-phone-boss pour transformer ma note vocale en Main Goal et liste de
 Boîte de réception axée sur les exceptions : **Focus Lock** compact sur 1 ligne, barre vocale sur 1 ligne, section **Needs You** épinglée avec déblocage **Anti-Spin** + règle optionnelle mémorisable, et parité complète sombre/clair.
 
 <p align="center">
-  <img src="../images/mission-control.jpg" alt="ADE Mission Control Thème Sombre pleine largeur" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control Thème Sombre pleine largeur" width="100%" />
 </p>
 
 <details>
 <summary><strong>Aperçu Thème Clair</strong></summary>
 <p align="center">
-  <img src="../images/mission-light.jpg" alt="ADE Mission Control Thème Clair pleine largeur" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control Thème Clair pleine largeur" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@ Boîte de réception axée sur les exceptions : **Focus Lock** compact sur 1 lig
 Choisissez quels bots intégrés ou perso rejoignent la mission du dépôt (`12` bots : `9` intégrés + `3` perso). Créez des spécialistes **Neon / Helium / Carbon / Hydrogen** avec aperçu **SVG 6 états** (`idle`, `thinking`, `working`, `spin`, `paused`, `done`) et tiroir **`Memory (N)`**.
 
 <p align="center">
-  <img src="../images/bot-squad.jpg" alt="Grille de 12 bots pleine largeur" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="Grille de 12 bots pleine largeur" width="100%" />
 </p>
 
 <p align="center">
-  <img src="../images/custom-bot-modal.jpg" alt="Fenêtre de création de bot personnalisé pleine largeur" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="Fenêtre de création de bot personnalisé pleine largeur" width="100%" />
 </p>
 
 ### Draft PR en 3 secondes et 5 portes (Visual Proof + Diff)
 La **file de livraison** replie les portes vertes en un bandeau fin, joint les captures **Visual Proof**, affiche un **Unified Diff** dépliable et fixe en bas la barre **Renvoyer / Draft PR**.
 
 <p align="center">
-  <img src="../images/ship-gates.jpg" alt="File de livraison 5 portes avec Visual Proof et Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="File de livraison 5 portes avec Visual Proof et Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ Haut de page</a></p>
@@ -157,7 +157,7 @@ La **file de livraison** replie les portes vertes en un bandeau fin, joint les c
 ## Architecture & Mémoire Cache-First
 
 <p align="center">
-  <img src="../images/architecture-flow.jpg" alt="Architecture ADE et pile mémoire Cache-First" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="Architecture ADE et pile mémoire Cache-First" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ Placer les éléments dynamiques à la fin préserve un fort taux de réussite I
 ## App mobile Antigravity & dictée multilingue
 
 <p align="center">
-  <img src="../images/mobile-voice.jpg" alt="Vues mobiles Antigravity, 3 modes de connexion et 9 langues" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Vues mobiles Antigravity, 3 modes de connexion et 9 langues" width="100%" />
 </p>
 
 - **Interface mobile `≤780px`** : La barre latérale se replie en 4 onglets en bas (**Poste** / **Livrer** / **Ops** / **Équipe**) avec champs `16px` anti-zoom, cibles tactiles `≥44px`, marges `env(safe-area-inset-*)` et pause automatique du polling lorsque `document.hidden` est vrai.

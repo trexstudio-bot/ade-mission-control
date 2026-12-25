@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="../images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Antigravity 向け Linear スタイル管理画面とスマホアプリ" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Antigravity 向け Linear スタイル管理画面とスマホアプリ" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@ ADE Mission Control を開いて Main Goal を固定して
 例外優先のインボックス。上部に 1 行の **Focus Lock**、音声対応コマンドバー、**要対応** のピン留め（**空転防止** 解除＋任意ルール保存）、ダーク／ライト両テーマに対応しています。
 
 <p align="center">
-  <img src="../images/mission-control.jpg" alt="ADE Mission Control ダークテーマ全幅画面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control ダークテーマ全幅画面" width="100%" />
 </p>
 
 <details>
 <summary><strong>ライトテーマを見る</strong></summary>
 <p align="center">
-  <img src="../images/mission-light.jpg" alt="ADE Mission Control ライトテーマ全幅画面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control ライトテーマ全幅画面" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@ ADE Mission Control を開いて Main Goal を固定して
 リポジトリごとに参加させる組み込み／カスタム Bot を切り替え可能（`12` 体：`9` 組み込み + `3` カスタム）。**Neon / Helium / Carbon / Hydrogen** ルートで専門 Bot を作成でき、**6 状態 SVG プレビュー**（`idle`、`thinking`、`working`、`spin`、`paused`、`done`）と **`Memory (N)`** ドロワーを備えます。
 
 <p align="center">
-  <img src="../images/bot-squad.jpg" alt="Bot 部隊 12 カード全幅画面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="Bot 部隊 12 カード全幅画面" width="100%" />
 </p>
 
 <p align="center">
-  <img src="../images/custom-bot-modal.jpg" alt="カスタム Bot 作成モーダル全幅画面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="カスタム Bot 作成モーダル全幅画面" width="100%" />
 </p>
 
 ### 3 秒・5 ゲート Draft PR（Visual Proof + Diff 展開）
 **出荷キュー** では通過したゲートを細いバーにまとめ、サンドボックス内の **Visual Proof** スクショ、展開可能な **Unified Diff**、下部に固定した **差し戻し / Draft PR** バーを表示します。
 
 <p align="center">
-  <img src="../images/ship-gates.jpg" alt="5 ゲート出荷キュー・Visual Proof・Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="5 ゲート出荷キュー・Visual Proof・Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ トップへ戻る</a></p>
@@ -157,7 +157,7 @@ ADE Mission Control を開いて Main Goal を固定して
 ## アーキテクチャと Cache-First メモリ
 
 <p align="center">
-  <img src="../images/architecture-flow.jpg" alt="ADE エンドツーエンド構成と Cache-First メモリ" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="ADE エンドツーエンド構成と Cache-First メモリ" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ flowchart LR
 ## Antigravity スマホアプリ＆多言語音声入力
 
 <p align="center">
-  <img src="../images/mobile-voice.jpg" alt="Antigravity スマホアプリ画面・3 接続モード・9 言語対応" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Antigravity スマホアプリ画面・3 接続モード・9 言語対応" width="100%" />
 </p>
 
 - **モバイル最適化 `≤780px` UI**：左サイドバーを底部 4 タブ（**司令室** / **出荷** / **運用** / **Bot 隊**）に折りたたみ、`16px` ズーム防止入力、`≥44px` タップ領域、`env(safe-area-inset-*)` 余白、`document.hidden` 時のポーリング自動停止に対応。

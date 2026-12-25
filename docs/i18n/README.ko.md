@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="../images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Antigravity용 Linear 스타일 제어판 및 모바일 앱" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Antigravity용 Linear 스타일 제어판 및 모바일 앱" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@ ADE Mission Control 열고 Main Goal 고정해줘
 예외 우선 인박스: 상단 한 줄 **Focus Lock**, 음성 우선 한 줄 커맨드 바, 상단 고정 **Needs You**(인라인 **공회전 방지** 해제 + 선택형 규칙 저장), 다크/라이트 토큰 일관성을 제공합니다.
 
 <p align="center">
-  <img src="../images/mission-control.jpg" alt="ADE Mission Control 다크 테마 전체 화면" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control 다크 테마 전체 화면" width="100%" />
 </p>
 
 <details>
 <summary><strong>라이트 테마 미리보기</strong></summary>
 <p align="center">
-  <img src="../images/mission-light.jpg" alt="ADE Mission Control 라이트 테마 전체 화면" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control 라이트 테마 전체 화면" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@ ADE Mission Control 열고 Main Goal 고정해줘
 저장소별로 참여할 기본/커스텀 봇을 켜고 끌 수 있습니다(`12`종: 기본 `9` + 커스텀 `3`). **Neon / Helium / Carbon / Hydrogen** 라우트로 전문 봇을 만들고, 실시간 **6상태 SVG 프리뷰**(`idle`, `thinking`, `working`, `spin`, `paused`, `done`)와 **`Memory (N)`** 드로어를 제공합니다.
 
 <p align="center">
-  <img src="../images/bot-squad.jpg" alt="봇 팀 12 카드 전체 화면" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="봇 팀 12 카드 전체 화면" width="100%" />
 </p>
 
 <p align="center">
-  <img src="../images/custom-bot-modal.jpg" alt="커스텀 봇 생성 모달 전체 화면" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="커스텀 봇 생성 모달 전체 화면" width="100%" />
 </p>
 
 ### 3초 5단계 Draft PR (Visual Proof + Diff 펼치기)
 **출시 큐**는 통과한 게이트를 얇은 상태 바로 접고, 샌드박스 **Visual Proof** 스크린샷과 펼칠 수 있는 **Unified Diff**, 하단 고정 **되돌리기 / Draft PR** 바를 표시합니다.
 
 <p align="center">
-  <img src="../images/ship-gates.jpg" alt="5단계 출시 큐, Visual Proof 및 Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="5단계 출시 큐, Visual Proof 및 Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ 맨 위로</a></p>
@@ -157,7 +157,7 @@ ADE Mission Control 열고 Main Goal 고정해줘
 ## 아키텍처 & Cache-First 메모리
 
 <p align="center">
-  <img src="../images/architecture-flow.jpg" alt="ADE 엔드투엔드 아키텍처 및 Cache-First 메모리" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="ADE 엔드투엔드 아키텍처 및 Cache-First 메모리" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ flowchart LR
 ## Antigravity 모바일 앱 & 다국어 음성
 
 <p align="center">
-  <img src="../images/mobile-voice.jpg" alt="Antigravity 모바일 앱 화면, 3가지 연결 모드 및 9개 언어 지원" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Antigravity 모바일 앱 화면, 3가지 연결 모드 및 9개 언어 지원" width="100%" />
 </p>
 
 - **모바일 우선 `≤780px` 셸**: 왼쪽 사이드바가 하단 4탭(**관제실** / **출시** / **도구** / **봇 팀**)으로 접히며, `16px` 확대 방지 입력창, `≥44px` 터치 영역, `env(safe-area-inset-*)` 여백, `document.hidden` 시 자동 폴링 일시정지를 지원합니다.

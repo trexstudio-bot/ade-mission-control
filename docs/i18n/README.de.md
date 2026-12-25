@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="../images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Linear-SaaS-Steuerung und Mobile-App für Antigravity" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Linear-SaaS-Steuerung und Mobile-App für Antigravity" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@ Nutze /ade-phone-boss, um meine Sprachnotiz in ein Main Goal und eine Checkliste
 Ausnahmeorientierter Posteingang: kompakter 1-Zeilen-**Focus Lock**, einzeilige Sprachbefehlsleiste, angehefteter **Needs You**-Bereich mit **Anti-Spin**-Entsperrung + optionaler Regel-Speicherung sowie konsistente Dark/Light-Tokens.
 
 <p align="center">
-  <img src="../images/mission-control.jpg" alt="ADE Mission Control Dark Theme volle Breite" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control Dark Theme volle Breite" width="100%" />
 </p>
 
 <details>
 <summary><strong>Light Theme ansehen</strong></summary>
 <p align="center">
-  <img src="../images/mission-light.jpg" alt="ADE Mission Control Light Theme volle Breite" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control Light Theme volle Breite" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@ Ausnahmeorientierter Posteingang: kompakter 1-Zeilen-**Focus Lock**, einzeilige 
 Schalte pro Repo fest, welche integrierten oder eigenen Bots mitarbeiten (`12` Bots: `9` integriert + `3` eigen). Erstelle Spezialisten auf **Neon / Helium / Carbon / Hydrogen** mit Live-**6-Status-SVG-Vorschau** (`idle`, `thinking`, `working`, `spin`, `paused`, `done`) und **`Memory (N)`**-Panel.
 
 <p align="center">
-  <img src="../images/bot-squad.jpg" alt="Bot-Team 12-Karten-Raster volle Breite" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="Bot-Team 12-Karten-Raster volle Breite" width="100%" />
 </p>
 
 <p align="center">
-  <img src="../images/custom-bot-modal.jpg" alt="Dialog Eigener Bot volle Breite" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="Dialog Eigener Bot volle Breite" width="100%" />
 </p>
 
 ### 3-Sekunden-5-Gate-Draft-PR (Visual Proof + Diff)
 Die **Ship Queue** klappt grüne Gates in einen schlanken Statusbalken ein, hängt sandboxed **Visual Proof**-Screenshots an, zeigt einen klappbaren **Unified Diff** und pinnt unten **Zurück / Draft PR**.
 
 <p align="center">
-  <img src="../images/ship-gates.jpg" alt="5-Gate Ship Queue mit Visual Proof und Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="5-Gate Ship Queue mit Visual Proof und Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ Nach oben</a></p>
@@ -157,7 +157,7 @@ Die **Ship Queue** klappt grüne Gates in einen schlanken Statusbalken ein, hän
 ## Architektur & Cache-First-Speicher
 
 <p align="center">
-  <img src="../images/architecture-flow.jpg" alt="ADE Architektur und Cache-First-Speicherstack" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="ADE Architektur und Cache-First-Speicherstack" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ Dynamische Inhalte am Ende halten die Implicit-Prompt-Cache-Rate hoch:
 ## Antigravity Phone App & mehrsprachige Spracheingabe
 
 <p align="center">
-  <img src="../images/mobile-voice.jpg" alt="Antigravity Phone App Ansichten, 3 Verbindungsmodi und 9 Sprachen" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Antigravity Phone App Ansichten, 3 Verbindungsmodi und 9 Sprachen" width="100%" />
 </p>
 
 - **Mobiles `≤780px`-Layout**: Klappt die Seitenleiste auf 4 untere Tabs (**Start** / **Ship** / **Ops** / **Team**) ein — mit `16px` Anti-Zoom-Eingaben, `≥44px` Touch-Zielen, `env(safe-area-inset-*)`-Abstand und Polling-Pause bei `document.hidden`.

@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="#showcase">
-  <img src="../images/hero-showcase.jpg" alt="ADE Mission Control v3.2.0 — Antigravity 專用 Linear 風格控制面板與手機 App" width="100%" />
+  <img src="https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f" alt="ADE Mission Control v3.2.0 — Antigravity 專用 Linear 風格控制面板與手機 App" width="100%" />
 </a>
 
 <br /><br />
@@ -103,13 +103,13 @@
 異常優先收件箱：頂部精簡單行 **Focus Lock**、單行 **語音優先** 指令列、置頂 **Needs You**（內建 **防空轉** 解鎖＋可選規則記憶），完整深色／淺色 token 一致。
 
 <p align="center">
-  <img src="../images/mission-control.jpg" alt="ADE Mission Control 深色主題全寬畫面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0" alt="ADE Mission Control 深色主題全寬畫面" width="100%" />
 </p>
 
 <details>
 <summary><strong>預覽淺色主題</strong></summary>
 <p align="center">
-  <img src="../images/mission-light.jpg" alt="ADE Mission Control 淺色主題全寬畫面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/874cab2f-79fc-42bf-8aff-e6cc73cb79b5" alt="ADE Mission Control 淺色主題全寬畫面" width="100%" />
 </p>
 </details>
 
@@ -117,18 +117,18 @@
 每個倉庫獨立開關要參與任務嘅內建或自訂 Bot（共 `12` 位：`9` 內建 + `3` 自訂）。建立專屬 **Neon / Helium / Carbon / Hydrogen** 專家 Bot，附即時 **6 態 SVG 動畫預覽**（`idle`、`thinking`、`working`、`spin`、`paused`、`done`）同可編輯 **`Memory (N)`** 抽屜。
 
 <p align="center">
-  <img src="../images/bot-squad.jpg" alt="Bot 團隊 12 格全寬畫面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/f1092675-299d-49d4-ac33-618caf40dfa5" alt="Bot 團隊 12 格全寬畫面" width="100%" />
 </p>
 
 <p align="center">
-  <img src="../images/custom-bot-modal.jpg" alt="建立自訂 Bot 彈窗全寬畫面" width="100%" />
+  <img src="https://github.com/user-attachments/assets/8f2a2886-8da5-4cae-b750-d18c64918f31" alt="建立自訂 Bot 彈窗全寬畫面" width="100%" />
 </p>
 
 ### 3 秒過 5 關 Draft PR（Visual Proof + 展開 Diff）
 **拍板佇列** 會將全綠關卡收窄成頂部狀態列，附上沙盒隔離嘅 **Visual Proof** 截圖、可展開 **Unified Diff**，底部固定 **退回重做 / 建立 Draft PR** 按鈕列，單手都拍到板。
 
 <p align="center">
-  <img src="../images/ship-gates.jpg" alt="5 關出貨佇列與 Visual Proof 及 Unified Diff" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3e4e179f-0ef0-470d-9dc1-5a75f386f312" alt="5 關出貨佇列與 Visual Proof 及 Unified Diff" width="100%" />
 </p>
 
 <p align="right"><a href="#top">↑ 返頂部</a></p>
@@ -157,7 +157,7 @@
 ## 架構與 Cache-First 記憶
 
 <p align="center">
-  <img src="../images/architecture-flow.jpg" alt="ADE 端到端架構與 Cache-First 記憶堆疊" width="100%" />
+  <img src="https://github.com/user-attachments/assets/68160562-bdc6-42fb-ac83-16c94e9ace27" alt="ADE 端到端架構與 Cache-First 記憶堆疊" width="100%" />
 </p>
 
 ```mermaid
@@ -217,7 +217,7 @@ flowchart LR
 ## Antigravity 手機 App 與多語言／廣東話語音
 
 <p align="center">
-  <img src="../images/mobile-voice.jpg" alt="Antigravity 手機 App 畫面、3 種連線模式與 9 語言支援" width="100%" />
+  <img src="https://github.com/user-attachments/assets/522210db-f603-4d46-9bb6-8f6fd1416995" alt="Antigravity 手機 App 畫面、3 種連線模式與 9 語言支援" width="100%" />
 </p>
 
 - **手機優先 `≤780px` 版面**：左側欄自動收成底部 4 格分頁（**指揮室** / **拍板** / **工具** / **Bot 隊**），配 `16px` 防縮放輸入框、`≥44px` 觸控區、`env(safe-area-inset-*)` 安全邊距，切到背景（`document.hidden`）即自動暫停輪詢省電。
