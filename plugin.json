@@ -1,0 +1,12 @@
+{
+  "name": "ade-mission-control",
+  "displayName": "ADE Mission Control",
+  "version": "3.2.0",
+  "description": "/swarm runs fast; ADE governs, isolates, trains, and ships safely — Linear SaaS UI, Grokbot animated bots, selectable squad, custom bots, human-confirmed Cache-First memory, 5-Gate Draft-Only PRs, Neon/Helium routing, 9-locale UI (en default), and 33 AGY 2.43 MCP annotations.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open ADE Mission Control in Simple Mode (Plan / Build / Ship) and lock my Main Goal",
+    "Use /ade-phone-boss on Antigravity Phone App (supports Remote Control, Cloud Remote Agents & multilingual/Cantonese Live Voice)",
+    "Use issue-to-pr to pull GitHub Issues into isolated Worktree lanes and open Draft-Only PRs"
+  ]
+}

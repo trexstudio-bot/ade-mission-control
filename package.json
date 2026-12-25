@@ -1,0 +1,25 @@
+{
+  "name": "antigravity-ade-mission-control",
+  "version": "3.2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "description": "Grokbot-inspired Boss-Engineer Multi-Bot ADE Control Plane MCP App for Antigravity (Desktop + Phone App)",
+  "scripts": {
+    "build": "node scripts/build-html.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm run build && npm test",
+    "start": "node server.mjs",
+    "start:mobile": "node server.mjs --http"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
